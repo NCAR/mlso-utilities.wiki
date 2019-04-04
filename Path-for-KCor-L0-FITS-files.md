@@ -5,7 +5,11 @@
        */2 6-18 * * * /home/mgalloy/production-pipeline/kcor-pipeline/bin/runkcor_rt.sh production > /dev/null 2>&1
        */30 15-19 * * * /home/mgalloy/production-pipeline/kcor-pipeline/bin/runkcor_eod.sh production > /dev/null 2>&1
 
-   Results are placed in `/export/data1/Data/KCor/{archive,engineering,fullres,logs,nrgf,raw}`. Results are picked up by the CME detection code which runs via a cron job run by `mgalloy` on `kodiak` via:
+   Results are placed in:
+
+       /export/data1/Data/KCor/{archive,engineering,fullres,logs,nrgf,raw}
+
+   Results are picked up by the CME detection code which runs via a cron job run by `mgalloy` on `kodiak` via:
 
        0,5,15,25,35,45,55 6-18 * * * /home/mgalloy/production-pipeline/kcor-pipeline/cme_detection/check_cme_det_realtime.sh > /dev/null 2>&1
 
