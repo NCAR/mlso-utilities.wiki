@@ -9,7 +9,7 @@
 
        /export/data1/Data/KCor/{archive,calib_files,engineering,fullres,logs,nrgf,process,raw}
 
-   and the L0 files are moved by the pipeline to:
+   and the L0 files are moved by the pipeline as it processes them to:
 
        /export/data1/Data/KCor/raw/YYYYMMDD/level0
 
@@ -32,7 +32,7 @@
        */10 10-22 * * * LD_LIBRARY_PATH=/home/mgalloy/anaconda3/lib /hao/acos/sw/pipeline/kcor-pipeline/bin/runkcor_rt.sh production > /dev/null 2>&1
        */30 19-23 * * * LD_LIBRARY_PATH=/home/mgalloy/anaconda3/lib /hao/acos/sw/pipeline/kcor-pipeline/bin/runkcor_eod.sh production > /dev/null 2>&1
 
-   L0 files are moved by the pipeline to:
+   L0 files are moved by the pipeline as it processes them to:
 
        /hao/mlsodata1/Data/KCor/raw/YYYYMMDD/level0
 
