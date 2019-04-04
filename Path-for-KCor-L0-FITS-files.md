@@ -30,3 +30,11 @@
 
        */10 10-22 * * * LD_LIBRARY_PATH=/home/mgalloy/anaconda3/lib /hao/acos/sw/pipeline/kcor-pipeline/bin/runkcor_rt.sh production > /dev/null 2>&1
        */30 19-23 * * * LD_LIBRARY_PATH=/home/mgalloy/anaconda3/lib /hao/acos/sw/pipeline/kcor-pipeline/bin/runkcor_eod.sh production > /dev/null 2>&1
+
+   L0 files are moved to:
+
+       /hao/mlsodata1/Data/KCor/raw/YYYYMMDD/level0
+
+   Eventually, the `raw` directories are migrated by year to other servers. Locations are given in:
+
+       /hao/kaula1/Data/KCor/routing.cfg
