@@ -1,0 +1,3 @@
+- KCor machine
+- `kodiak.mlso.ucar.edu`
+- `mlsodata.hao.ucar.edu`
