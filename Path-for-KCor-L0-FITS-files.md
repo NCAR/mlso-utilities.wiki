@@ -1,5 +1,7 @@
 1. Created on KCor instrument machine (name?) in directory (name?) by process/script (name? run by who?)
+
 2. Transferred to `kodiak` at `/data/kcor/YYYYMMDD` by process/script (name? run by who?)
+
 3. Transferred to `/export/data1/Data/KCor/raw/YYYYMMDD` by process/script (name? run by who?) where it is processed by the `kodiak` KCor pipeline as a cron job run by `mgalloy` on `kodiak` via:
 
        */2 6-18 * * * /home/mgalloy/production-pipeline/kcor-pipeline/bin/runkcor_rt.sh production > /dev/null 2>&1
@@ -26,7 +28,11 @@
        /export/data1/Data/KCor/{cme_movies,hpr,hpr_diff,logs}
 
 4. KCor L0 files are inserted into the LDM queue by script (name?).
-5. KCor L0 files are transferred to `mlsodata` at `/hao/mlsodata1/Data/KCor/raw/YYYYMMDD` by the LDM process run by `ldm` and configured via files in `~ldm/etc`.
+
+5. KCor L0 files are transferred to `mlsodata` at `/hao/mlsodata1/Data/KCor/raw/YYYYMMDD` by the LDM process run by `ldm` and configured via files in `~ldm/etc`. A cron job run as `ldm` on `mlsodata` that creates the raw directory for the day and makes a link to it at `~/ldm/data/kcor` via:
+
+       00 01 * * * /home/ldm/bin/kcordir.sh
+
 6. KCor pipeline processes L0 files to create higher level KCor products and places them on the archive via a cron job run by `mgalloy` on `kaula` via:
 
        */10 10-22 * * * LD_LIBRARY_PATH=/home/mgalloy/anaconda3/lib /hao/acos/sw/pipeline/kcor-pipeline/bin/runkcor_rt.sh production > /dev/null 2>&1
