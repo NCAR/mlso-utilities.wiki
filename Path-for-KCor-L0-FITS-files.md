@@ -25,8 +25,9 @@
 
        /export/data1/Data/KCor/{cme_movies,hpr,hpr_diff,logs}
 
-4. Transferred to `mlsodata` at `/hao/mlsodata1/Data/KCor/raw/YYYYMMDD` by LDM
-5. KCor pipeline processes L0 files to create higher level KCor products and places them on the archive via a cron job run by `mgalloy` on `kaula` via:
+4. KCor L0 files are inserted into the LDM queue by script (name?).
+5. KCor L0 files are transferred to `mlsodata` at `/hao/mlsodata1/Data/KCor/raw/YYYYMMDD` by the LDM process run by `ldm` and configured via files in `~ldm/etc`.
+6. KCor pipeline processes L0 files to create higher level KCor products and places them on the archive via a cron job run by `mgalloy` on `kaula` via:
 
        */10 10-22 * * * LD_LIBRARY_PATH=/home/mgalloy/anaconda3/lib /hao/acos/sw/pipeline/kcor-pipeline/bin/runkcor_rt.sh production > /dev/null 2>&1
        */30 19-23 * * * LD_LIBRARY_PATH=/home/mgalloy/anaconda3/lib /hao/acos/sw/pipeline/kcor-pipeline/bin/runkcor_eod.sh production > /dev/null 2>&1
@@ -35,6 +36,6 @@
 
        /hao/mlsodata1/Data/KCor/raw/YYYYMMDD/level0
 
-   Eventually, the `raw` directories are manually migrated by year to other servers. Locations are given in:
+7. Eventually, the `raw` directories are manually migrated by year to other servers. Locations are given in:
 
        /hao/kaula1/Data/KCor/routing.cfg
