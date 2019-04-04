@@ -2,3 +2,5 @@
 
 - [[observer logs|Path for observer logs]]
 - [[KCor L0 FITS files|Path for KCor L0 FITS files]]
+- [[KCor machine log|Path for KCor machine log]]
+- [[KCor t1/t2 logs|Path for KCor t1/t2 logs]]
