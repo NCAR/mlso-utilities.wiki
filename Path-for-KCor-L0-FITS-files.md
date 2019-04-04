@@ -15,7 +15,7 @@
 
    CME detection results are placed in:
 
-      /export/data1/Data/KCor/{cme_movies,hpr,hpr_diff,logs}
+       /export/data1/Data/KCor/{cme_movies,hpr,hpr_diff,logs}
 
 4. Transferred to `mlsodata` at `/hao/mlsodata1/Data/KCor/raw/YYYYMMDD` by LDM
 5. KCor pipeline processes L0 files to create higher level KCor products and places them on the archive via a cron job run by `mgalloy` on `kaula` via:
