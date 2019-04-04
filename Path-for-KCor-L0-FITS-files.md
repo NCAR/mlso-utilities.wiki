@@ -9,6 +9,14 @@
 
        /export/data1/Data/KCor/{archive,calib_files,engineering,fullres,logs,nrgf,process,raw}
 
+   and the L0 files are moved to:
+
+       /export/data1/Data/KCor/raw/YYYYMMDD/level0
+
+   Results older than 14 days are scrubbed via a cron job run by `mgalloy` on `kodiak` via:
+
+       0 1 * * * /home/mgalloy/bin/scrub_rt_kcor_files.sh
+
    Results are picked up by the CME detection code which runs via a cron job run by `mgalloy` on `kodiak` via:
 
        0,5,15,25,35,45,55 6-18 * * * /home/mgalloy/production-pipeline/kcor-pipeline/cme_detection/check_cme_det_realtime.sh > /dev/null 2>&1
