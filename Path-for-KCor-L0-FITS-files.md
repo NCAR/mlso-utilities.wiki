@@ -7,11 +7,15 @@
 
    Results are placed in:
 
-       /export/data1/Data/KCor/{archive,engineering,fullres,logs,nrgf,raw}
+       /export/data1/Data/KCor/{archive,calib_files,engineering,fullres,logs,nrgf,process,raw}
 
    Results are picked up by the CME detection code which runs via a cron job run by `mgalloy` on `kodiak` via:
 
        0,5,15,25,35,45,55 6-18 * * * /home/mgalloy/production-pipeline/kcor-pipeline/cme_detection/check_cme_det_realtime.sh > /dev/null 2>&1
+
+   CME detection results are placed in:
+
+      /export/data1/Data/KCor/{cme_movies,hpr,hpr_diff,logs}
 
 4. Transferred to `mlsodata` at `/hao/mlsodata1/Data/KCor/raw/YYYYMMDD` by LDM
 5. KCor pipeline processes L0 files to create higher level KCor products and places them on the archive via a cron job run by `mgalloy` on `kaula` via:
