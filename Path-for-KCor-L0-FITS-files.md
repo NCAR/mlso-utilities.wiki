@@ -35,6 +35,6 @@
 
        /hao/mlsodata1/Data/KCor/raw/YYYYMMDD/level0
 
-   Eventually, the `raw` directories are migrated by year to other servers. Locations are given in:
+   Eventually, the `raw` directories are manually migrated by year to other servers. Locations are given in:
 
        /hao/kaula1/Data/KCor/routing.cfg
