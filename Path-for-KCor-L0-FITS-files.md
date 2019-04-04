@@ -1,6 +1,6 @@
-1. Created on KCor instrument machine (name?) in `directory_name` by process/script
-2. Transferred to `kodiak` at `/data/kcor/YYYYMMDD` by process/script
-3. Transferred to `/export/data1/Data/KCor/raw/YYYYMMDD` by process/script where it is processed by the `kodiak` KCor pipeline as a cron job run by `mgalloy` on `kodiak` via:
+1. Created on KCor instrument machine (name?) in directory (name?) by process/script (name? run by who?)
+2. Transferred to `kodiak` at `/data/kcor/YYYYMMDD` by process/script (name? run by who?)
+3. Transferred to `/export/data1/Data/KCor/raw/YYYYMMDD` by process/script (name? run by who?) where it is processed by the `kodiak` KCor pipeline as a cron job run by `mgalloy` on `kodiak` via:
 
        */2 6-18 * * * /home/mgalloy/production-pipeline/kcor-pipeline/bin/runkcor_rt.sh production > /dev/null 2>&1
        */30 15-19 * * * /home/mgalloy/production-pipeline/kcor-pipeline/bin/runkcor_eod.sh production > /dev/null 2>&1
