@@ -5,3 +5,5 @@ These include:
 `startLog` Which creates the to log file and adds the header information.
 
 2. The `/home/ldm/luna/scripts/CpMlsoLog` run by `ldm` on `kodiak` is responsible for moving the log file in to a spool directory.  It does this by checking for a file with the name `YYDoY` in the `/data/mlsolog` once every minute.  And then calls `/home/ldm/luna/scripts/CpLogsToMisc` to do the actual copying.  
+
+3. ........
