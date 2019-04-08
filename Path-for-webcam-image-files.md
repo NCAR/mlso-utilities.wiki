@@ -1,1 +1,7 @@
+-`Building camera` is managed via a raspberry pi computer in a weatherproof box mounted to the north of the building looking south focused on the MLSO dome.  The computer connects to the mlso network on the internal `mlso-psk` network.  Images are taken by the local user `pi` via a cronjob that runs every minute to trigger `/home/pi/scripts/timeLapse.py`  The script takes an image locally and then it copies the image to `kodiak:/data/webcams/BuildingCam/YYYYMMDD/YYYYMMDD-HHMMSS.jpg`.  The connection to kodiak is done via the `samba` service and is mounted as user `mlso`.
+
+-`Dome` and `Spar` cameras are managed by the windows machine iwii.  Images are created by running two instances of by the java program `yawcam`.  Spar cam images are created locally in `c:\webcam-images\YYYYMMDD\YYYY-MM-DD-HH-MM-SS-FFF.jpg`  Dome cam images are created locally in `c:\tnlenterprises\timelapse\fish-eye\YYYYMMDD\YYYY-MM-DD-HH-MM-SS-FFF.jpg`  
+
+Files are copied from `iwii` to `kodiak` via a samba mount of `kodiak:/data` to `z:\`.   Spar cam images are copied to `/data/webcams/SparCam/YYYYMMDD/YYYY-MM-DD-HH-MM-SS-FFF.jpg`  Dome cam images are copied to `/data/webcams/DomeCam/YYYYMMDD/YYYY-MM-DD-HH-MM-SS-FFF.jpg` via the `c:\tnlentherprises\timelapse\fish eye managment.py` the script which is started via the windows task manager.  The `fish eye managment.py`
+ 
 - `kodiak.mlso.ucar.edu`
