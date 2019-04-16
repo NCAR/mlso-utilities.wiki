@@ -1,1 +1,1 @@
-- `kodiak.mlso.ucar.edu`
+- `kodiak.mlso.ucar.edu:/data/sgs`
