@@ -1,1 +1,2 @@
-- `kodiak.mlso.ucar.edu`
+- `kodiak.mlso.ucar.edu:/data/shabar`
+- `/hao/mlsodata1/Data/shabar/raw`
