@@ -1,4 +1,4 @@
-1. Created on KCor windows machine instrument machine in `e:\YYYYMMDD\avg` as a `YYYYMMDD_HHMMSS_kcor.bin` file by socketcam.exe.  Header information is added by the LabVIEW k-cor observing.vi and the file is saved as `YYYYMMDD_HHMMSS_kcor.fts`.  
+1. Created on KCor Windows machine instrument machine in `e:\YYYYMMDD\avg` as a `YYYYMMDD_HHMMSS_kcor.bin` file by socketcam.exe.  Header information is added by the LabVIEW k-cor observing.vi and the file is saved as `YYYYMMDD_HHMMSS_kcor.fts`.  
 
 2. The .fts data file is transferred to `kodiak` via a samba share on windows that mounts z:\ to  `/data/kcor/` as the `kodiak` user `mlso`.  The LabVIEW vi that creates the .fts in `e:\YYYYMMDD\avg`, creates the folder (as needed) `z:\YYYYMMDD\` and does the real-time copy of the .fts file into `z:\YYYYMMDD\`   
 
