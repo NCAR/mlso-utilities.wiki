@@ -1,9 +1,9 @@
 Flow of a UCoMP L0 FITS file from collection to processing to archiving:
 
-1. Level 0 FITS files are created on the UCoMP instrument machine (Windows).
-2. Transfered to `kodiak:/data/ucomp/YYYYMMDD`. HOW?
-3. Transferred to `dawn:/export/data1/Data/UCoMP/incoming/YYYYMMDD`. inotify
-4. mahi processes the data nightly from cronjob:
+1. Level 0 FITS files are created on the UCoMP instrument machine (Windows). ([TODO]: details needed)
+2. Transfered to `kodiak:/data/ucomp/YYYYMMDD`. ([TODO]: details needed)
+3. Transferred to `dawn:/export/data1/Data/UCoMP/incoming/YYYYMMDD` with an `inotify`. ([TODO]: details needed)
+4. mahi processes the data nightly via a bash script (which launches an IDL script) launched from a cronjob:
 
    ``` console
    */10 19-23 * * * /hao/acos/sw/pipeline/ucomp-pipeline/bin/ucomp_eod_today.sh production > /dev/null 2>&1
